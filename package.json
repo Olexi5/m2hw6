@@ -4,10 +4,15 @@
   "description": "",
   "license": "ISC",
   "author": "",
+  "homepage": "https://olexi5.github.io/m2hw6/",
+  "type": "module",
   "scripts": {
-    "start": "parcel src/index.html"
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /m2hw7/",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.16.4"
   }
 }
