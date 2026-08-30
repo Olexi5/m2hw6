@@ -8,7 +8,7 @@
   "type": "module",
   "scripts": {
     "start": "parcel src/index.html",
-    "build": "parcel build src/index.html --public-url /m2hw7/",
+    "build": "parcel build src/index.html",
     "deploy": "gh-pages -d dist"
   },
   "dependencies": {
